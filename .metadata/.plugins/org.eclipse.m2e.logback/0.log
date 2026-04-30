@@ -1,0 +1,61 @@
+2026-02-28 23:44:17,765 [Worker-0: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2026-02-28 23:48:35,815 [Worker-18: Building] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.dependencyinjection:TypesOfDI:0.0.1-SNAPSHOT @ D:\eclipse-workspace\TypesOfDI\pom.xml.
+2026-02-28 23:48:37,700 [Worker-18: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\eclipse-workspace\TypesOfDI\src\main\resources
+2026-02-28 23:48:37,709 [Worker-18: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\eclipse-workspace\TypesOfDI\src\test\resources
+2026-02-28 23:48:39,161 [Worker-3: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\eclipse-workspace\TypesOfDI\src\main\resources
+2026-02-28 23:48:39,165 [Worker-3: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\eclipse-workspace\TypesOfDI\src\test\resources
+2026-02-28 23:48:40,933 [Worker-3: Building] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: TypesOfDI:com.dependencyinj:0.0.1-SNAPSHOT @ D:\eclipse-workspace\com.dependencyinj\pom.xml.
+2026-02-28 23:48:41,013 [Worker-3: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\eclipse-workspace\com.dependencyinj\src\main\resources
+2026-02-28 23:48:41,018 [Worker-3: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\eclipse-workspace\com.dependencyinj\src\test\resources
+2026-02-28 23:48:41,447 [Worker-3: Building] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.sandeep:jdbc:0.0.1-SNAPSHOT @ D:\eclipse-workspace\jdbc\pom.xml.
+2026-02-28 23:48:41,581 [Worker-3: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\eclipse-workspace\jdbc\src\main\resources
+2026-02-28 23:48:41,592 [Worker-3: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\eclipse-workspace\jdbc\src\test\resources
+2026-02-28 23:48:42,001 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\eclipse-workspace\com.dependencyinj\src\main\resources
+2026-02-28 23:48:42,005 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\eclipse-workspace\com.dependencyinj\src\test\resources
+2026-02-28 23:48:42,322 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\eclipse-workspace\jdbc\src\main\resources
+2026-02-28 23:48:42,325 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\eclipse-workspace\jdbc\src\test\resources
+2026-02-28 23:48:42,683 [Worker-6: Building] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.sandeep:jdbc_prepared_st:0.0.1-SNAPSHOT @ D:\eclipse-workspace\jdbc_prepared_st\pom.xml.
+2026-02-28 23:48:42,816 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\eclipse-workspace\jdbc_prepared_st\src\main\resources
+2026-02-28 23:48:42,820 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\eclipse-workspace\jdbc_prepared_st\src\test\resources
+2026-02-28 23:48:43,129 [Worker-6: Building] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.sandeep:jdbc_transaction:0.0.1-SNAPSHOT @ D:\eclipse-workspace\jdbc_transaction\pom.xml.
+2026-02-28 23:48:43,206 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\eclipse-workspace\jdbc_transaction\src\main\resources
+2026-02-28 23:48:43,211 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\eclipse-workspace\jdbc_transaction\src\test\resources
+2026-02-28 23:48:43,698 [Worker-6: Building] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.sandeep:junit-samplemvn:0.0.1-SNAPSHOT @ D:\eclipse-workspace\junit-samplemvn\pom.xml.
+2026-02-28 23:48:43,853 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\eclipse-workspace\junit-samplemvn\src\main\resources
+2026-02-28 23:48:43,858 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\eclipse-workspace\junit-samplemvn\src\test\resources
+2026-02-28 23:48:44,563 [Worker-15: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\eclipse-workspace\jdbc_prepared_st\src\main\resources
+2026-02-28 23:48:44,568 [Worker-15: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\eclipse-workspace\jdbc_prepared_st\src\test\resources
+2026-02-28 23:48:44,873 [Worker-15: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\eclipse-workspace\jdbc_transaction\src\main\resources
+2026-02-28 23:48:44,878 [Worker-15: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\eclipse-workspace\jdbc_transaction\src\test\resources
+2026-02-28 23:48:45,100 [Worker-15: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\eclipse-workspace\junit-samplemvn\src\main\resources
+2026-02-28 23:48:45,103 [Worker-15: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\eclipse-workspace\junit-samplemvn\src\test\resources
+2026-02-28 23:52:15,440 [Worker-9: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\eclipse-workspace\TypesOfDI\src\main\resources
+2026-02-28 23:52:15,452 [Worker-9: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\eclipse-workspace\TypesOfDI\src\test\resources
+2026-02-28 23:52:16,595 [Worker-9: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\eclipse-workspace\com.dependencyinj\src\main\resources
+2026-02-28 23:52:16,599 [Worker-9: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\eclipse-workspace\com.dependencyinj\src\test\resources
+2026-02-28 23:52:16,697 [Worker-9: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\eclipse-workspace\jdbc\src\main\resources
+2026-02-28 23:52:16,702 [Worker-9: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\eclipse-workspace\jdbc\src\test\resources
+2026-02-28 23:52:16,798 [Worker-9: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\eclipse-workspace\jdbc_prepared_st\src\main\resources
+2026-02-28 23:52:16,803 [Worker-9: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\eclipse-workspace\jdbc_prepared_st\src\test\resources
+2026-02-28 23:52:16,908 [Worker-9: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\eclipse-workspace\jdbc_transaction\src\main\resources
+2026-02-28 23:52:16,912 [Worker-9: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\eclipse-workspace\jdbc_transaction\src\test\resources
+2026-02-28 23:52:17,021 [Worker-9: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\eclipse-workspace\junit-samplemvn\src\main\resources
+2026-02-28 23:52:17,025 [Worker-9: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\eclipse-workspace\junit-samplemvn\src\test\resources
+2026-02-28 23:54:11,457 [Worker-10: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2026-03-05 12:00:48,696 [Worker-1: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is out-of-date. Trying to update.
+2026-03-17 17:21:12,264 [Worker-1: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2026-03-23 20:01:19,174 [Worker-2: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is out-of-date. Trying to update.
+2026-03-23 20:09:18,942 [Worker-17: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\eclipse-workspace\TypesOfDI\src\main\resources
+2026-03-23 20:09:18,955 [Worker-17: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\eclipse-workspace\TypesOfDI\src\test\resources
+2026-03-23 20:09:20,409 [Worker-13: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\eclipse-workspace\com.dependencyinj\src\main\resources
+2026-03-23 20:09:20,414 [Worker-13: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\eclipse-workspace\com.dependencyinj\src\test\resources
+2026-03-23 20:09:20,658 [Worker-13: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\eclipse-workspace\jdbc\src\main\resources
+2026-03-23 20:09:20,663 [Worker-13: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\eclipse-workspace\jdbc\src\test\resources
+2026-03-23 20:09:20,859 [Worker-13: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\eclipse-workspace\jdbc_prepared_st\src\main\resources
+2026-03-23 20:09:20,864 [Worker-13: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\eclipse-workspace\jdbc_prepared_st\src\test\resources
+2026-03-23 20:09:21,037 [Worker-13: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\eclipse-workspace\jdbc_transaction\src\main\resources
+2026-03-23 20:09:21,041 [Worker-13: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\eclipse-workspace\jdbc_transaction\src\test\resources
+2026-03-23 20:09:21,230 [Worker-13: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\eclipse-workspace\junit-samplemvn\src\main\resources
+2026-03-23 20:09:21,234 [Worker-13: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\eclipse-workspace\junit-samplemvn\src\test\resources
+2026-03-25 22:24:48,581 [Worker-2: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is out-of-date. Trying to update.
+2026-04-02 17:59:06,704 [Worker-2: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is out-of-date. Trying to update.
